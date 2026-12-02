@@ -1,0 +1,2 @@
+# Python >= 3.10. Uses the Python standard library only.
+# No third-party packages, external datasets, model weights, or API keys.

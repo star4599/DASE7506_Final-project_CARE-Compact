@@ -1,0 +1,6 @@
+[
+  {"id":"heldout_mixed_quotes","input":"\"x,y\",\"z\"\"q\",\n","expected":[["x,y","z\"q",""]]},
+  {"id":"heldout_multiline_unicode","input":"id,note\n7,\"第一行\n第二行\"\n","expected":[["id","note"],["7","第一行\n第二行"]]},
+  {"id":"heldout_blank_line","input":"a,b\n\n1,2\n","expected":[["a","b"],[],["1","2"]]},
+  {"id":"heldout_quoted_crlf","input":"a,b\r\n1,\"x\r\ny\"\r\n","expected":[["a","b"],["1","x\r\ny"]]}
+]

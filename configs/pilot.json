@@ -1,0 +1,15 @@
+{
+  "experiment_id": "care-compact-controlled-csv-v1",
+  "memory_budget_bytes": 4096,
+  "history_tail_units": 6,
+  "history_distractors": 60,
+  "max_memory_repairs": 1,
+  "pressure_threshold": 0.8,
+  "redundancy_threshold": 0.5,
+  "redundancy_window": 2,
+  "worker_timeout_seconds": 5.0,
+  "budget_unit": "complete canonical JSON encoded as UTF-8 bytes",
+  "compressor": "deterministic recency clipping with version-aware exact deduplication",
+  "model_calls": 0,
+  "training_steps": 0
+}

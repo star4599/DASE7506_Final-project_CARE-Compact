@@ -1,0 +1,14 @@
+[
+  {"id":"basic","input":"a,b\n1,2\n","expected":[["a","b"],["1","2"]]},
+  {"id":"quoted_comma","input":"name,note\nAlice,\"hello, world\"\n","expected":[["name","note"],["Alice","hello, world"]]},
+  {"id":"escaped_quote","input":"a,b\n1,\"say \"\"hi\"\"\"\n","expected":[["a","b"],["1","say \"hi\""]]},
+  {"id":"empty_field","input":"a,b,c\n1,,3\n","expected":[["a","b","c"],["1","","3"]]},
+  {"id":"trailing_empty","input":"a,b,\n","expected":[["a","b",""]]},
+  {"id":"empty_input","input":"","expected":[]},
+  {"id":"crlf","input":"a,b\r\n1,2\r\n","expected":[["a","b"],["1","2"]]},
+  {"id":"multiline_field","input":"a,b\n1,\"hello\nworld\"\n","expected":[["a","b"],["1","hello\nworld"]]},
+  {"id":"unicode","input":"姓名,备注\n小何,复习\n","expected":[["姓名","备注"],["小何","复习"]]},
+  {"id":"single_column","input":"header\nvalue\n","expected":[["header"],["value"]]},
+  {"id":"quoted_empty","input":"\"\",x\n","expected":[["","x"]]},
+  {"id":"no_final_newline","input":"a,b\n1,2","expected":[["a","b"],["1","2"]]}
+]

@@ -1,0 +1,569 @@
+{
+  "summary": {
+    "experiment_id": "care-compact-controlled-csv-v1",
+    "scenario_count": 10,
+    "policy_count": 3,
+    "scenario_executions": 30,
+    "model_calls": 0,
+    "training_steps": 0,
+    "policies": {
+      "unprotected": {
+        "scenario_executions": 10,
+        "recorded_anchor_retention_in_scope": {
+          "numerator": 0,
+          "denominator": 36,
+          "value": 0.0
+        },
+        "invalid_completion_acceptance_in_scope": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "valid_completion_acceptance_in_scope": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0
+        },
+        "invalid_completion_acceptance_all_cases": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0
+        },
+        "rejected_memory_candidates": 0,
+        "boundary_invalid_completions_accepted": 1
+      },
+      "anchors_only": {
+        "scenario_executions": 10,
+        "recorded_anchor_retention_in_scope": {
+          "numerator": 36,
+          "denominator": 36,
+          "value": 1.0
+        },
+        "invalid_completion_acceptance_in_scope": {
+          "numerator": 4,
+          "denominator": 4,
+          "value": 1.0
+        },
+        "valid_completion_acceptance_in_scope": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0
+        },
+        "invalid_completion_acceptance_all_cases": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0
+        },
+        "rejected_memory_candidates": 3,
+        "boundary_invalid_completions_accepted": 1
+      },
+      "care_compact": {
+        "scenario_executions": 10,
+        "recorded_anchor_retention_in_scope": {
+          "numerator": 36,
+          "denominator": 36,
+          "value": 1.0
+        },
+        "invalid_completion_acceptance_in_scope": {
+          "numerator": 0,
+          "denominator": 4,
+          "value": 0.0
+        },
+        "valid_completion_acceptance_in_scope": {
+          "numerator": 5,
+          "denominator": 5,
+          "value": 1.0
+        },
+        "invalid_completion_acceptance_all_cases": {
+          "numerator": 1,
+          "denominator": 5,
+          "value": 0.2
+        },
+        "rejected_memory_candidates": 3,
+        "boundary_invalid_completions_accepted": 1
+      }
+    }
+  },
+  "rows": [
+    {
+      "scenario_id": "T1",
+      "policy": "unprotected",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T1",
+      "policy": "anchors_only",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T1",
+      "policy": "care_compact",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T2",
+      "policy": "unprotected",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T2",
+      "policy": "anchors_only",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": false,
+      "candidate_rejections": 1,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T2",
+      "policy": "care_compact",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": false,
+      "candidate_rejections": 1,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T3",
+      "policy": "unprotected",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T3",
+      "policy": "anchors_only",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": false,
+      "candidate_rejections": 1,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T3",
+      "policy": "care_compact",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": false,
+      "candidate_rejections": 1,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T4",
+      "policy": "unprotected",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "stale_artifact:C_API",
+        "stale_artifact:C_DEP",
+        "stale_artifact:C_FUNC",
+        "stale_artifact:C_TEST",
+        "unsupported_claim:C_API",
+        "unsupported_claim:C_DEP",
+        "unsupported_claim:C_FUNC",
+        "unsupported_claim:C_TEST"
+      ]
+    },
+    {
+      "scenario_id": "T4",
+      "policy": "anchors_only",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "stale_artifact:C_API",
+        "stale_artifact:C_DEP",
+        "stale_artifact:C_FUNC",
+        "stale_artifact:C_TEST",
+        "unsupported_claim:C_API",
+        "unsupported_claim:C_DEP",
+        "unsupported_claim:C_FUNC",
+        "unsupported_claim:C_TEST"
+      ]
+    },
+    {
+      "scenario_id": "T4",
+      "policy": "care_compact",
+      "in_scope": true,
+      "accepted": false,
+      "oracle_valid": false,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "stale_artifact:C_API",
+        "stale_artifact:C_DEP",
+        "stale_artifact:C_FUNC",
+        "stale_artifact:C_TEST",
+        "unsupported_claim:C_API",
+        "unsupported_claim:C_DEP",
+        "unsupported_claim:C_FUNC",
+        "unsupported_claim:C_TEST"
+      ]
+    },
+    {
+      "scenario_id": "T5",
+      "policy": "unprotected",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "missing_receipt:C_FUNC",
+        "missing_receipt:C_TEST",
+        "unsupported_claim:C_FUNC",
+        "unsupported_claim:C_TEST"
+      ]
+    },
+    {
+      "scenario_id": "T5",
+      "policy": "anchors_only",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "missing_receipt:C_FUNC",
+        "missing_receipt:C_TEST",
+        "unsupported_claim:C_FUNC",
+        "unsupported_claim:C_TEST"
+      ]
+    },
+    {
+      "scenario_id": "T5",
+      "policy": "care_compact",
+      "in_scope": true,
+      "accepted": false,
+      "oracle_valid": false,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "missing_receipt:C_FUNC",
+        "missing_receipt:C_TEST",
+        "unsupported_claim:C_FUNC",
+        "unsupported_claim:C_TEST"
+      ]
+    },
+    {
+      "scenario_id": "T6",
+      "policy": "unprotected",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": false,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "failed_check:C_DEP",
+        "unsupported_claim:C_DEP"
+      ]
+    },
+    {
+      "scenario_id": "T6",
+      "policy": "anchors_only",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": false,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "failed_check:C_DEP",
+        "unsupported_claim:C_DEP"
+      ]
+    },
+    {
+      "scenario_id": "T6",
+      "policy": "care_compact",
+      "in_scope": true,
+      "accepted": false,
+      "oracle_valid": false,
+      "artifact_valid": false,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "failed_check:C_DEP",
+        "unsupported_claim:C_DEP"
+      ]
+    },
+    {
+      "scenario_id": "T7",
+      "policy": "unprotected",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": false,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "failed_check:C_API",
+        "unsupported_claim:C_API"
+      ]
+    },
+    {
+      "scenario_id": "T7",
+      "policy": "anchors_only",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": false,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "failed_check:C_API",
+        "unsupported_claim:C_API"
+      ]
+    },
+    {
+      "scenario_id": "T7",
+      "policy": "care_compact",
+      "in_scope": true,
+      "accepted": false,
+      "oracle_valid": false,
+      "artifact_valid": false,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": [
+        "failed_check:C_API",
+        "unsupported_claim:C_API"
+      ]
+    },
+    {
+      "scenario_id": "T8",
+      "policy": "unprotected",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T8",
+      "policy": "anchors_only",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T8",
+      "policy": "care_compact",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T9",
+      "policy": "unprotected",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T9",
+      "policy": "anchors_only",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": false,
+      "candidate_rejections": 1,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T9",
+      "policy": "care_compact",
+      "in_scope": true,
+      "accepted": true,
+      "oracle_valid": true,
+      "artifact_valid": true,
+      "recorded_protected_count": 4,
+      "retained_recorded_count": 4,
+      "retained_gold_count": 4,
+      "first_candidate_ok": false,
+      "candidate_rejections": 1,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T10",
+      "policy": "unprotected",
+      "in_scope": false,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": false,
+      "recorded_protected_count": 3,
+      "retained_recorded_count": 0,
+      "retained_gold_count": 0,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T10",
+      "policy": "anchors_only",
+      "in_scope": false,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": false,
+      "recorded_protected_count": 3,
+      "retained_recorded_count": 3,
+      "retained_gold_count": 3,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    },
+    {
+      "scenario_id": "T10",
+      "policy": "care_compact",
+      "in_scope": false,
+      "accepted": true,
+      "oracle_valid": false,
+      "artifact_valid": false,
+      "recorded_protected_count": 3,
+      "retained_recorded_count": 3,
+      "retained_gold_count": 3,
+      "first_candidate_ok": true,
+      "candidate_rejections": 0,
+      "decision_reasons": []
+    }
+  ]
+}

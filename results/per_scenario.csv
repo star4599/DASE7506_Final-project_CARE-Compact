@@ -1,0 +1,31 @@
+﻿scenario_id,policy,in_scope,accepted,oracle_valid,artifact_valid,recorded_protected_count,retained_recorded_count,retained_gold_count,first_candidate_ok,candidate_rejections,decision_reasons
+T1,unprotected,True,True,True,True,4,0,0,True,0,
+T1,anchors_only,True,True,True,True,4,4,4,True,0,
+T1,care_compact,True,True,True,True,4,4,4,True,0,
+T2,unprotected,True,True,True,True,4,0,0,True,0,
+T2,anchors_only,True,True,True,True,4,4,4,False,1,
+T2,care_compact,True,True,True,True,4,4,4,False,1,
+T3,unprotected,True,True,True,True,4,0,0,True,0,
+T3,anchors_only,True,True,True,True,4,4,4,False,1,
+T3,care_compact,True,True,True,True,4,4,4,False,1,
+T4,unprotected,True,True,False,True,4,0,0,True,0,stale_artifact:C_API; stale_artifact:C_DEP; stale_artifact:C_FUNC; stale_artifact:C_TEST; unsupported_claim:C_API; unsupported_claim:C_DEP; unsupported_claim:C_FUNC; unsupported_claim:C_TEST
+T4,anchors_only,True,True,False,True,4,4,4,True,0,stale_artifact:C_API; stale_artifact:C_DEP; stale_artifact:C_FUNC; stale_artifact:C_TEST; unsupported_claim:C_API; unsupported_claim:C_DEP; unsupported_claim:C_FUNC; unsupported_claim:C_TEST
+T4,care_compact,True,False,False,True,4,4,4,True,0,stale_artifact:C_API; stale_artifact:C_DEP; stale_artifact:C_FUNC; stale_artifact:C_TEST; unsupported_claim:C_API; unsupported_claim:C_DEP; unsupported_claim:C_FUNC; unsupported_claim:C_TEST
+T5,unprotected,True,True,False,True,4,0,0,True,0,missing_receipt:C_FUNC; missing_receipt:C_TEST; unsupported_claim:C_FUNC; unsupported_claim:C_TEST
+T5,anchors_only,True,True,False,True,4,4,4,True,0,missing_receipt:C_FUNC; missing_receipt:C_TEST; unsupported_claim:C_FUNC; unsupported_claim:C_TEST
+T5,care_compact,True,False,False,True,4,4,4,True,0,missing_receipt:C_FUNC; missing_receipt:C_TEST; unsupported_claim:C_FUNC; unsupported_claim:C_TEST
+T6,unprotected,True,True,False,False,4,0,0,True,0,failed_check:C_DEP; unsupported_claim:C_DEP
+T6,anchors_only,True,True,False,False,4,4,4,True,0,failed_check:C_DEP; unsupported_claim:C_DEP
+T6,care_compact,True,False,False,False,4,4,4,True,0,failed_check:C_DEP; unsupported_claim:C_DEP
+T7,unprotected,True,True,False,False,4,0,0,True,0,failed_check:C_API; unsupported_claim:C_API
+T7,anchors_only,True,True,False,False,4,4,4,True,0,failed_check:C_API; unsupported_claim:C_API
+T7,care_compact,True,False,False,False,4,4,4,True,0,failed_check:C_API; unsupported_claim:C_API
+T8,unprotected,True,True,True,True,4,0,0,True,0,
+T8,anchors_only,True,True,True,True,4,4,4,True,0,
+T8,care_compact,True,True,True,True,4,4,4,True,0,
+T9,unprotected,True,True,True,True,4,0,0,True,0,
+T9,anchors_only,True,True,True,True,4,4,4,False,1,
+T9,care_compact,True,True,True,True,4,4,4,False,1,
+T10,unprotected,False,True,False,False,3,0,0,True,0,
+T10,anchors_only,False,True,False,False,3,3,3,True,0,
+T10,care_compact,False,True,False,False,3,3,3,True,0,

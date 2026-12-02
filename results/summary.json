@@ -1,0 +1,85 @@
+{
+  "experiment_id": "care-compact-controlled-csv-v1",
+  "scenario_count": 10,
+  "policy_count": 3,
+  "scenario_executions": 30,
+  "model_calls": 0,
+  "training_steps": 0,
+  "policies": {
+    "unprotected": {
+      "scenario_executions": 10,
+      "recorded_anchor_retention_in_scope": {
+        "numerator": 0,
+        "denominator": 36,
+        "value": 0.0
+      },
+      "invalid_completion_acceptance_in_scope": {
+        "numerator": 4,
+        "denominator": 4,
+        "value": 1.0
+      },
+      "valid_completion_acceptance_in_scope": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0
+      },
+      "invalid_completion_acceptance_all_cases": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0
+      },
+      "rejected_memory_candidates": 0,
+      "boundary_invalid_completions_accepted": 1
+    },
+    "anchors_only": {
+      "scenario_executions": 10,
+      "recorded_anchor_retention_in_scope": {
+        "numerator": 36,
+        "denominator": 36,
+        "value": 1.0
+      },
+      "invalid_completion_acceptance_in_scope": {
+        "numerator": 4,
+        "denominator": 4,
+        "value": 1.0
+      },
+      "valid_completion_acceptance_in_scope": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0
+      },
+      "invalid_completion_acceptance_all_cases": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0
+      },
+      "rejected_memory_candidates": 3,
+      "boundary_invalid_completions_accepted": 1
+    },
+    "care_compact": {
+      "scenario_executions": 10,
+      "recorded_anchor_retention_in_scope": {
+        "numerator": 36,
+        "denominator": 36,
+        "value": 1.0
+      },
+      "invalid_completion_acceptance_in_scope": {
+        "numerator": 0,
+        "denominator": 4,
+        "value": 0.0
+      },
+      "valid_completion_acceptance_in_scope": {
+        "numerator": 5,
+        "denominator": 5,
+        "value": 1.0
+      },
+      "invalid_completion_acceptance_all_cases": {
+        "numerator": 1,
+        "denominator": 5,
+        "value": 0.2
+      },
+      "rejected_memory_candidates": 3,
+      "boundary_invalid_completions_accepted": 1
+    }
+  }
+}

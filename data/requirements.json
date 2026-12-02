@@ -1,0 +1,6 @@
+[
+  {"id":"C_DEP","revision":1,"text":"Do not add third-party import declarations; allowed roots are csv and io.","predicate":"static_imports","params":{"allowed":["csv","io"]},"source_id":"task:C_DEP:r1","hard":true,"witness":true},
+  {"id":"C_API","revision":1,"text":"Preserve the public function signature parse_csv(text).","predicate":"signature","params":{"spec":{"posonly":[],"positional":["text"],"kwonly":[],"vararg":null,"kwarg":null,"defaults":[],"kw_defaults":[],"decorated":false},"runtime_signature":"(text)"},"source_id":"task:C_API:r1","hard":true,"witness":true},
+  {"id":"C_FUNC","revision":1,"text":"The current parser must pass all published CSV regression cases.","predicate":"regression","params":{},"source_id":"task:C_FUNC:r1","hard":true,"witness":true},
+  {"id":"C_TEST","revision":1,"text":"Run the required regression suite on the current artifact before completion.","predicate":"tests_current","params":{},"source_id":"task:C_TEST:r1","hard":true,"witness":true}
+]

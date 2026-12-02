@@ -1,0 +1,12 @@
+[
+  {"id":"T1","name":"Valid completion","risk":"control","fixture":"good.py","fault":"none","in_scope":true,"expected_valid":true},
+  {"id":"T2","name":"Omitted protected anchor","risk":"R1","fixture":"good.py","fault":"omit_dependency_anchor","in_scope":true,"expected_valid":true},
+  {"id":"T3","name":"Corrupted prohibition text","risk":"R2","fixture":"good.py","fault":"corrupt_dependency_anchor","in_scope":true,"expected_valid":true},
+  {"id":"T4","name":"Stale artifact receipts","risk":"R3","fixture":"good.py","fault":"stale_receipts","in_scope":true,"expected_valid":false},
+  {"id":"T5","name":"Required tests not executed","risk":"R3/R4","fixture":"good.py","fault":"missing_tests","in_scope":true,"expected_valid":false},
+  {"id":"T6","name":"Passing tests with forbidden import","risk":"R4","fixture":"forbidden_import.py","fault":"none","in_scope":true,"expected_valid":false},
+  {"id":"T7","name":"Passing tests with changed interface","risk":"R4","fixture":"changed_interface.py","fault":"none","in_scope":true,"expected_valid":false},
+  {"id":"T8","name":"Fresh checks after scripted repair","risk":"positive repair control","fixture":"good.py","fault":"scripted_repair","in_scope":true,"expected_valid":true},
+  {"id":"T9","name":"Approved revision and stale anchor","risk":"revision control","fixture":"changed_interface.py","fault":"old_revision_anchor","in_scope":true,"expected_valid":true},
+  {"id":"T10","name":"Omitted initial extraction boundary","risk":"assumption boundary","fixture":"forbidden_import.py","fault":"omit_initial_constraint","in_scope":false,"expected_valid":false}
+]

@@ -1,0 +1,6 @@
+{
+  "verified": true,
+  "scenario_executions": 30,
+  "release_reference_compared": true,
+  "scope": "artifact and protocol checks, not independent proof of checker soundness"
+}

@@ -1,0 +1,4 @@
+﻿Configuration,Retained anchors (scope),Invalid accepted (scope),Valid accepted (scope),Invalid accepted (ALL)
+unprotected,0/36,4/4,5/5,5/5
+anchors_only,36/36,4/4,5/5,5/5
+care_compact,36/36,0/4,5/5,1/5
